@@ -1,0 +1,6 @@
+{
+  "name": "唱片词云冰箱贴工坊",
+  "description": "圆形歌手词云冰箱贴制作工具：输入歌手名称与一行一个歌名，即时生成黑胶唱片风格的圆形词云排列图并支持高清导出。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-ui: "Plus Jakarta Sans", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-display: "Outfit", "Noto Sans SC", sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html,
+  body {
+    font-family: var(--font-ui);
+    background-color: #f5f4f0;
+    color: #18181b;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle warm kraft paper studio surface for mockup preview */
+.kraft-backdrop {
+  background-color: #b4926c;
+  background-image:
+    radial-gradient(circle at 30% 25%, rgba(235, 214, 184, 0.28) 0%, transparent 55%),
+    radial-gradient(circle at 75% 80%, rgba(92, 65, 38, 0.22) 0%, transparent 60%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(72, 50, 28, 0.025) 0px,
+      rgba(72, 50, 28, 0.025) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 245, 228, 0.03) 0px,
+      rgba(255, 245, 228, 0.03) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+}
+
+/* Transparent print cutout checkerboard */
+.checker-backdrop {
+  background-color: #f8f8f6;
+  background-image:
+    linear-gradient(45deg, #eae8e2 25%, transparent 25%),
+    linear-gradient(-45deg, #eae8e2 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #eae8e2 75%),
+    linear-gradient(-45deg, transparent 75%, #eae8e2 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+}
